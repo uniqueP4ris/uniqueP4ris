@@ -17,6 +17,11 @@ Aplicación web para registrar ideas de proyectos con título, descripción, cat
 - Hecha con **PHP, Laravel y Filament**.
 - Migraciones, relación categorías–ideas, eliminación lógica y panel de estadísticas.
 
+### [ProyectoIS](https://github.com/MaxSP-bit/ProyectoIS)
+Sistema centralizado para registrar, organizar y dar seguimiento a la información de los contribuyentes y a los oficios de revisión fiscal, y consultarla mediante búsquedas y filtros
+- Hecho con **PHP, Laravel y Filament**.
+- Participación en Widgets, base de datos, permisos de usuario.
+
 ## Tecnologías
 
 | Área | Herramientas |
